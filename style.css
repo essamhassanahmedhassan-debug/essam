@@ -1,0 +1,265 @@
+
+
+body{
+background-color: #1f0317;
+padding: 20px;
+margin: 5px;  
+box-shadow: -5px 5px 50px rgb(0, 0, 0) ;
+}
+section{
+ display: flex;
+}
+nav{
+    border-radius: 50% 35%;
+    background-color: #910168; 
+    animation-duration: 25s;
+    animation-name: essam;
+    height: 50px;
+    box-shadow: 10px 15px 50px rgb(242, 240, 240) ;
+}
+
+nav:hover{
+margin: 20px;
+box-sizing: border-box;
+}
+ul{
+
+border-radius: 35% 15%;
+height:40px;
+background-color: rgb(255, 255, 255);
+   }
+li{
+   text-decoration-style:solid;
+direction: rtl;
+    color: #000000;
+ border-radius: 0px 25px;
+ 
+ margin-left: 180px;
+ font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+ padding-top: 10px ;
+font-size: 25px;
+ box-shadow: 5px 10px 50px rgb(183, 188, 182) ;
+}
+li:hover{
+color: #fff9f9;
+background-color: rgb(0, 0, 0);
+border-radius: 50%;
+box-sizing: border-box;
+direction: inherit;
+}
+
+ section{
+
+border-radius: 5%;
+   box-shadow: 15px 15px 35px rgb(255, 249, 249) ;
+   border: solid white 2px ;
+   margin: 20px;
+   margin-top: 40px;
+   height: 350px;
+   padding: 50px;
+   padding-left: 50px;
+ 
+}
+
+
+.whats{
+   width: 150px;
+   position:relative;
+   text-align: right;
+   height: 100px;
+}
+ 
+
+div{
+background-color: #131314;
+border-radius: 15%;
+margin: 25px;
+overflow: hidden;
+text-align: center;
+overflow: hidden;
+  
+width: 200px;
+height: 280px;
+overflow: hidden;
+border: dotted 5px cornsilk;
+padding: 20px;
+box-shadow: -1px 15px 45px rgb(225, 224, 224) ;
+}
+
+div:hover{
+ background-color: #ffffff;
+ border: dotted rgb(84, 49, 83) 5px;
+ padding: 25px;
+ margin: 35px;
+ box-shadow: -1px 10px 35px rgb(255, 255, 255) ;
+ border-radius: 22%;
+}
+
+
+.one{
+background-color: rgb(49, 27, 38);
+border: rgb(255, 255, 255) solid 2px;
+}
+
+
+#tow{
+
+   background-color: rgb(24, 35, 25); 
+   border: rgb(118, 117, 117) solid 2px;
+}
+
+
+
+
+img{
+width:150px;
+height: 150px;
+ margin-top: 25px;
+ margin-bottom: 20px;
+ box-shadow: 5px 15px 50px rgb(183, 188, 182) ;
+border-radius:35%;
+ border: solid 3px rgb(0, 0, 0);
+ 
+  
+    padding: 4px;
+    
+    background-color: rgb(255, 255, 255);
+  
+   
+  
+   
+}
+
+img:hover{
+border-radius: 50%;
+   
+    background-color: #ffffff;
+    border: rgb(255, 255, 255) 3px solid;
+    padding: 15x;
+    box-shadow: 5px 20px 50px rgb(24, 24, 25) ;
+}
+
+ 
+
+
+
+a {
+
+    color: #fff9f9;
+    text-decoration: none;
+    text-align: center;
+    font-size:30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border-radius: 20%;
+    background-color: black;
+    border:dashed cornsilk 2px;
+  
+  box-shadow: 9px 15px 35px rgb(255, 249, 249) ;
+    
+    
+}
+
+a:hover{
+
+zoom: 0.8;
+  color: #ffffff;
+  background-color: #000000;
+  border: solid 2px cornsilk;
+  border-radius: 50%;
+box-shadow: 5px 20px 30px rgb(0, 0, 0) ;
+}
+
+
+
+
+div.te{
+    border-radius:  0%;
+width: 96%;
+    color: #ffffff;
+  display: flex;
+background-color: black;
+height:280px;
+align-items: center;
+box-sizing: border-box;
+}
+
+iframe{
+
+  
+margin-bottom: 10px;
+  padding-left: 350px;
+
+ 
+}
+
+
+p{
+
+    font-size: 40px;
+}
+p:hover{
+
+color: #ffffff;
+background-color: #1a0b0b;
+border-radius: 50%;
+border: dotted 4px rgb(230, 219, 12) ;
+box-shadow: 5px 10px 50px rgb(183, 188, 182) ;
+}
+
+
+video{
+    
+    border-radius: 25px;
+    height: 700px;
+    width: 100%;
+    
+   
+    
+    
+}
+
+
+
+@keyframes essam{
+
+
+0%{
+
+   
+    box-shadow: 5px 10px 50px #624040  ;
+}
+
+20%{
+
+   
+    box-shadow: -10px 5px 50px rgb(57, 78, 61);
+}
+
+40%{
+
+   
+    box-shadow: -5px 10px 50px rgb(27, 57, 40) ;
+}
+
+60%{
+
+    
+    box-shadow: -20px 15px 50px rgb(62, 60, 107) ;
+}
+
+80%{
+
+   
+    box-shadow: 15px -20px 50px rgb(81, 58, 75) ;
+}
+
+100%{
+
+
+    box-shadow: 5px -6px 50px rgb(255, 255, 255) ;
+}
+
+}
+
+
+
